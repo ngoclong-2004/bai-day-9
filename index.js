@@ -202,3 +202,18 @@ const noPhoneAndEmail=employees.filter((employee)=>{
 })
 console.log(`không có email và sđt`)
 console.log(noPhoneAndEmail)
+
+employees.forEach(employee=>{
+    if(!employee.email){
+        employee.email=`${employee.id}_${employee.position}@gmail.com`}
+          return employee
+})
+console.log(`cập nhật email mới`)
+console.log(employees)
+
+
+const totalSalary = employees.reduce((sum , employee)=>{
+   return sum + employee.salary
+},0)
+console.log(`tổng lương phải trả cho nhân viên trong 1 tháng là ${totalSalary}`)
+
